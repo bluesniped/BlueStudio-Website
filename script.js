@@ -10,15 +10,19 @@
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
 
-menuToggle.addEventListener("click", () => {
+if (menuToggle && navigation) {
 
-    const isOpen = navigation.classList.toggle("active");
+    menuToggle.addEventListener("click", () => {
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
+        const isOpen = navigation.classList.toggle("active");
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
+        menuToggle.setAttribute("aria-expanded", isOpen);
 
-});
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+
+    });
+
+}
 
 
 /* CLOSE MENU AFTER NAVIGATION */

@@ -9,10 +9,11 @@
     --surface: #101a2b;
     --surface-light: #14243a;
     --blue: #39a9ff;
-    --light-blue: #8bd2ff;
-    --white: #f5f8ff;
-    --muted: #91a0b7;
+    --light-blue: #a6dcff;
+    --white: #f7faff;
+    --muted: #9aa8bc;
     --green: #43d99b;
+    --line: rgba(255, 255, 255, 0.10);
 }
 
 * {
@@ -27,10 +28,11 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Segoe UI", "Trebuchet MS", sans-serif;
     background: var(--background);
     color: var(--white);
     overflow-x: hidden;
+    line-height: 1.5;
 }
 
 a {
@@ -44,6 +46,7 @@ button {
 
 img {
     max-width: 100%;
+    display: block;
 }
 
 
@@ -60,9 +63,9 @@ img {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(8, 13, 24, 0.94);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid #ffffff12;
+    background: rgba(8, 13, 24, 0.90);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--line);
 }
 
 .logo {
@@ -180,9 +183,13 @@ img {
    HERO
 ========================================= */
 
+main {
+    overflow: hidden;
+}
+
 .hero {
     min-height: 730px;
-    padding: 100px 8%;
+    padding: 90px 8%;
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
     align-items: center;
@@ -227,10 +234,10 @@ img {
 }
 
 .hero h1 {
-    font-size: clamp(65px, 8vw, 110px);
-    line-height: 0.95;
+    font-size: clamp(58px, 7.5vw, 104px);
+    line-height: 0.92;
     font-weight: 900;
-    letter-spacing: -5px;
+    letter-spacing: -4px;
 }
 
 .hero h1 span,
@@ -313,10 +320,14 @@ img {
    GAME SECTION
 ========================================= */
 
+section[id] {
+    scroll-margin-top: 88px;
+}
+
 .game-section {
-    padding: 120px 10%;
-    border-top: 1px solid #ffffff12;
-    background: #0b1322;
+    padding: 110px 10%;
+    border-top: 1px solid var(--line);
+    background: linear-gradient(180deg, #0b1322 0%, #0d1728 100%);
 }
 
 .game-content {
@@ -396,9 +407,10 @@ img {
     margin-top: 85px;
     position: relative;
     overflow: hidden;
-    border-radius: 12px;
+    border-radius: 10px;
     border: 1px solid #39a9ff40;
     background: var(--surface);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
 }
 
 .island-preview img {
@@ -888,11 +900,18 @@ footer .copyright {
     }
 
     .hero {
-        padding: 75px 6%;
+        padding: 68px 6% 75px;
+        min-height: auto;
     }
 
     .hero h1 {
+        font-size: clamp(48px, 16vw, 72px);
         letter-spacing: -3px;
+    }
+
+    .hero-info {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .hero-info {
