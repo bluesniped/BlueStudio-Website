@@ -1,14 +1,16 @@
 
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="theme-color" content="#080d18">
-    <meta name="description" content="BlueStudio – Independent Game Development. Blue Party erscheint 2027 auf Steam.">
+    <meta name="description" content="BlueStudio is an indie game development studio. Discover Blue Party, coming to Steam in 2027.">
 
-    <title>BlueStudio – Independent Game Development</title>
+    <meta name="theme-color" content="#080d18">
+
+    <title>BlueStudio | Creating Blue Party</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,30 +18,44 @@
 <body>
 
     <!-- NAVIGATION -->
+
     <header class="navbar">
+
         <a href="#home" class="logo">
             BLUE<span>STUDIO</span>
-            <small>INDIE GAME DEVELOPMENT</small>
+            <small>INDEPENDENT GAME DEVELOPMENT</small>
         </a>
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Menü öffnen" aria-expanded="false">
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navigation"
+        >
             ☰
         </button>
 
         <nav id="navigation">
+
             <a href="#home">Home</a>
-            <a href="#game">Our Game</a>
+            <a href="#game">Blue Party</a>
             <a href="#characters">Characters</a>
+            <a href="#devlog">Dev Updates</a>
             <a href="#studio">Studio</a>
+
         </nav>
 
-        <a href="#game" class="nav-button">Discover Blue Party ↗</a>
+        <a href="#game" class="nav-button">
+            OUR GAME ↗
+        </a>
+
     </header>
 
 
-    <!-- HERO -->
     <main>
+
+        <!-- HERO SECTION -->
 
         <section class="hero" id="home">
 
@@ -49,94 +65,165 @@
 
                 <div class="status">
                     <span class="status-dot"></span>
-                    INDEPENDENT GAME STUDIO
+                    INDEPENDENT GAME DEVELOPMENT
                 </div>
+
+                <p class="eyebrow">WELCOME TO BLUESTUDIO</p>
 
                 <h1>
                     WE CREATE<br>
-                    <span>GAMES.</span>
+                    <span>WORLDS.</span>
                 </h1>
 
                 <p>
-                    Small studio. Big ideas.
-                    We create games designed to bring people together.
+                    We are an independent game development studio
+                    creating colorful worlds, memorable characters
+                    and unforgettable adventures.
+
+                    Our first adventure is called Blue Party.
                 </p>
 
                 <div class="hero-buttons">
+
                     <a href="#game" class="button primary">
-                        Discover Blue Party
+                        DISCOVER BLUE PARTY ↗
                     </a>
 
-                    <a href="#studio" class="button secondary">
-                        About BlueStudio
+                    <a href="#devlog" class="button secondary">
+                        FOLLOW DEVELOPMENT
                     </a>
+
                 </div>
 
                 <div class="hero-info">
+
                     <div>
-                        <strong>2027</strong>
-                        <span>FIRST GAME RELEASE</span>
+                        <strong>01</strong>
+                        <span>UPCOMING GAME</span>
                     </div>
 
                     <div>
-                        <strong>BLUE PARTY</strong>
-                        <span>OUR UPCOMING GAME</span>
+                        <strong>2027</strong>
+                        <span>EXPECTED RELEASE</span>
                     </div>
+
+                    <div>
+                        <strong>STEAM</strong>
+                        <span>PLATFORM</span>
+                    </div>
+
                 </div>
 
             </div>
 
+
             <div class="hero-art">
+
                 <img
-    src="images/blue-party-characters.png"
-    alt="Die vier Charaktere aus Blue Party"
-    class="character-image"
->
+                    src="images/blue-party-characters.png"
+                    alt="The four Blue Party characters"
+                    class="character-image"
+                >
 
                 <div class="art-label">
-                    <span>MEET THE CREW</span>
-                    <span>BLUE PARTY © BLUESTUDIO</span>
+                    <span>MEET THE BLUE PARTY CREW</span>
+                    <span>01 — 04</span>
                 </div>
+
             </div>
 
         </section>
 
 
-        <!-- GAME SECTION -->
+        <!-- BLUE PARTY -->
+
         <section class="game-section" id="game">
 
-            <div class="section-label">01 / OUR UPCOMING GAME</div>
+            <div class="section-label">
+                01 / DISCOVER BLUE PARTY
+            </div>
 
             <div class="game-content">
 
                 <div>
-                    <p class="eyebrow">THE NEXT BIG ADVENTURE</p>
+
+                    <p class="eyebrow">
+                        YOUR NEXT ADVENTURE STARTS HERE
+                    </p>
 
                     <h2>
-                        INTRODUCING<br>
-                        <span>BLUE PARTY</span>
+                        YOUR TEAM.<br>
+                        YOUR ISLAND.<br>
+                        <span>YOUR CUP.</span>
                     </h2>
 
                     <p class="game-description">
-                        Meet the characters, discover the world
-                        and get ready for Blue Party.
 
-                        Our first indie game is currently in development.
-                        More information, gameplay and announcements
-                        will follow.
+                        Hole dir den Inselpokal in einer spannenden Story!
+
+                        Entdecke eine farbenfrohe Inselwelt,
+                        lerne außergewöhnliche Charaktere kennen
+                        und erlebe ein Abenteuer voller Überraschungen.
+
+                        Blue Party ist unser kommendes Indie-Game
+                        und befindet sich aktuell in Entwicklung.
+
                     </p>
 
-                    <a href="#steam" class="button primary">
-                        Explore the game ↗
+                    <a href="#characters" class="button primary">
+                        MEET THE CHARACTERS ↗
                     </a>
+
                 </div>
 
+
                 <div class="release-card">
-                    <span class="release-label">EXPECTED RELEASE</span>
+
+                    <span class="release-label">
+                        EXPECTED RELEASE
+                    </span>
+
                     <strong>2027</strong>
-                    <span class="release-platform">PC · STEAM</span>
+
+                    <span class="release-platform">
+                        PC · STEAM
+                    </span>
+
                     <div class="release-line"></div>
-                    <p>Something exciting is coming.</p>
+
+                    <p>
+                        The Island Cup is waiting for you.
+                    </p>
+
+                    <span class="release-status">
+                        CURRENTLY IN DEVELOPMENT
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- STADIUM IMAGE -->
+
+            <div class="island-preview">
+
+                <img
+                    src="images/turnierinsel-stadion.png"
+                    alt="The tournament island stadium from Blue Party"
+                    loading="lazy"
+                >
+
+                <div class="preview-caption">
+
+                    <span>
+                        EXPLORE THE WORLD OF BLUE PARTY
+                    </span>
+
+                    <span>
+                        IN-GAME PREVIEW
+                    </span>
+
                 </div>
 
             </div>
@@ -145,73 +232,267 @@
 
 
         <!-- CHARACTERS -->
+
         <section class="characters-section" id="characters">
 
-            <div class="section-label">02 / MEET THE CHARACTERS</div>
+            <div class="section-label">
+                02 / MEET THE CREW
+            </div>
+
+            <p class="eyebrow">
+                FOUR CHARACTERS. ONE ADVENTURE.
+            </p>
 
             <h2>
-                FOUR CHARACTERS.<br>
-                <span>ONE BIG PARTY.</span>
+                MEET YOUR<br>
+                <span>NEW FAVORITES.</span>
             </h2>
 
             <p class="characters-description">
-                Every great adventure needs unforgettable characters.
-                Meet the crew of Blue Party.
+
+                Every adventure needs a great team.
+
+                Get to know the four characters of Blue Party
+                and discover the crew behind the adventure.
+
             </p>
 
+
             <div class="characters-art">
-              <img
-    src="images/blue-party-characters.png"
-    alt="Die vier Blue Party Charaktere"
-    loading="lazy"
->
+
+                <img
+                    src="images/blue-party-characters.png"
+                    alt="Brumble, Lumi, Nira and Pico"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <div class="character-grid">
+
+                <article class="character-card">
+                    <span class="character-number">01</span>
+                    <h3>BRUMBLE</h3>
+                    <p>
+                        Meet Brumble, one of the faces
+                        of the Blue Party crew.
+                    </p>
+                </article>
+
+                <article class="character-card">
+                    <span class="character-number">02</span>
+                    <h3>LUMI</h3>
+                    <p>
+                        Meet Lumi, a colorful part
+                        of the adventure.
+                    </p>
+                </article>
+
+                <article class="character-card">
+                    <span class="character-number">03</span>
+                    <h3>NIRA</h3>
+                    <p>
+                        Meet Nira, ready to explore
+                        the island.
+                    </p>
+                </article>
+
+                <article class="character-card">
+                    <span class="character-number">04</span>
+                    <h3>PICO</h3>
+                    <p>
+                        Meet Pico, another member
+                        of the Blue Party crew.
+                    </p>
+                </article>
+
+            </div>
+
+
+            <p class="character-note">
+                MORE ABOUT OUR CHARACTERS WILL BE REVEALED SOON.
+            </p>
+
+        </section>
+
+
+        <!-- DEVELOPMENT UPDATES -->
+
+        <section class="devlog-section" id="devlog">
+
+            <div class="section-label">
+                03 / BEHIND THE SCENES
+            </div>
+
+            <div class="devlog-header">
+
+                <div>
+
+                    <p class="eyebrow">
+                        FOLLOW OUR JOURNEY
+                    </p>
+
+                    <h2>
+                        DEVELOPMENT<br>
+                        <span>UPDATES.</span>
+                    </h2>
+
+                    <p class="devlog-description">
+
+                        Follow the development of Blue Party!
+
+                        On this page, we will share regular updates,
+                        new screenshots, gameplay previews,
+                        behind-the-scenes content and announcements.
+
+                        Be part of the journey towards 2027.
+
+                    </p>
+
+                </div>
+
+
+                <div class="devlog-badge">
+
+                    <span class="devlog-dot"></span>
+
+                    DEVELOPMENT IN PROGRESS
+
+                </div>
+
+            </div>
+
+
+            <div class="devlog-grid">
+
+                <article class="devlog-card">
+
+                    <span class="update-tag">
+                        COMING SOON
+                    </span>
+
+                    <h3>GAME DEVELOPMENT</h3>
+
+                    <p>
+                        Get a closer look at how Blue Party
+                        is being created.
+                    </p>
+
+                </article>
+
+
+                <article class="devlog-card">
+
+                    <span class="update-tag">
+                        COMING SOON
+                    </span>
+
+                    <h3>WORLD & GAMEPLAY</h3>
+
+                    <p>
+                        Discover new areas, gameplay features
+                        and previews of the island.
+                    </p>
+
+                </article>
+
+
+                <article class="devlog-card">
+
+                    <span class="update-tag">
+                        COMING SOON
+                    </span>
+
+                    <h3>NEWS & ANNOUNCEMENTS</h3>
+
+                    <p>
+                        Stay up to date with important
+                        BlueStudio and Blue Party news.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <div class="devlog-footer">
+
+                <span>
+                    THE JOURNEY TO 2027 STARTS NOW.
+                </span>
+
+                <span>
+                    MORE UPDATES SOON ↗
+                </span>
+
             </div>
 
         </section>
 
 
         <!-- STUDIO -->
+
         <section class="studio-section" id="studio">
 
-            <div class="section-label">03 / WHO WE ARE</div>
+            <div class="section-label">
+                04 / WHO WE ARE
+            </div>
+
+            <p class="eyebrow">
+                INDEPENDENT GAME DEVELOPMENT
+            </p>
 
             <h2>
-                BUILT WITH<br>
-                <span>PASSION.</span>
+                SMALL STUDIO.<br>
+                <span>BIG IDEAS.</span>
             </h2>
 
             <p>
+
                 BlueStudio is an independent game development studio
                 focused on creating unique gaming experiences.
 
-                We believe in creativity, memorable characters
-                and games that bring people together.
+                With Blue Party, we are building a colorful world
+                filled with characters, adventures and possibilities.
+
+                Our journey is just beginning.
+
             </p>
 
             <div class="studio-tag">
-                INDEPENDENT · CREATIVE · PASSIONATE
+                CREATING SOMETHING SPECIAL · SINCE 2026
             </div>
 
         </section>
 
 
-        <!-- STEAM -->
-        <section class="steam-section" id="steam">
+        <!-- RELEASE / STEAM -->
 
-            <p class="eyebrow">COMING IN 2027</p>
+        <section class="steam-section">
 
-            <h2>READY TO PLAY?</h2>
-
-            <p>
-                Blue Party is coming to Steam.
-                Stay tuned for more announcements.
+            <p class="eyebrow">
+                THE ADVENTURE BEGINS IN 2027
             </p>
 
-            <button class="button primary" id="steamButton">
-                Steam page coming soon
-            </button>
+            <h2>
+                READY FOR<br>
+                <span>THE ISLAND CUP?</span>
+            </h2>
 
-            <p id="steamMessage" class="steam-message" aria-live="polite"></p>
+            <p>
+                Blue Party is planned to launch on Steam in 2027.
+                Stay tuned for development updates and announcements.
+            </p>
+
+            <div class="release-highlight">
+                <strong>2027</strong>
+                <span>COMING TO STEAM</span>
+            </div>
+
+            <a href="#devlog" class="button primary">
+                FOLLOW OUR DEVELOPMENT ↗
+            </a>
 
         </section>
 
@@ -219,13 +500,29 @@
 
 
     <!-- FOOTER -->
+
     <footer>
 
-        <a href="#home" class="footer-logo">
+        <div class="footer-logo">
             BLUE<span>STUDIO</span>
-        </a>
+        </div>
 
-        <p>Independent Game Development Studio</p>
+        <p>
+            Independent Game Development.
+        </p>
+
+        <p>
+            Creating the world of Blue Party.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#game">Blue Party</a>
+            <a href="#characters">Characters</a>
+            <a href="#devlog">Dev Updates</a>
+
+        </div>
 
         <p class="copyright">
             © <span id="currentYear"></span> BlueStudio.
