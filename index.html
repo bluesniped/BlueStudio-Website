@@ -4,59 +4,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meine erste Website</title>
+
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="BlueStudio – Independent Game Development. Blue Party erscheint 2027 auf Steam.">
+
+    <title>BlueStudio – Independent Game Development</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <div class="logo">MY<span>WEBSITE</span></div>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            BLUE<span>STUDIO</span>
+            <small>INDIE GAME DEVELOPMENT</small>
+        </a>
 
-        <nav>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Menü öffnen" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation">
             <a href="#home">Home</a>
-            <a href="#about">Über mich</a>
-            <a href="#contact">Kontakt</a>
+            <a href="#game">Our Game</a>
+            <a href="#characters">Characters</a>
+            <a href="#studio">Studio</a>
         </nav>
+
+        <a href="#game" class="nav-button">Discover Blue Party ↗</a>
     </header>
 
+
+    <!-- HERO -->
     <main>
-        <section id="home" class="hero">
+
+        <section class="hero" id="home">
+
+            <div class="hero-background"></div>
+
             <div class="hero-content">
-                <p class="subtitle">WILLKOMMEN AUF MEINER WEBSITE</p>
 
-                <h1>Meine erste <span>Website.</span></h1>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    INDEPENDENT GAME STUDIO
+                </div>
 
-                <p class="description">
-                    Das ist meine selbst programmierte Website.
-                    Entwickelt mit HTML, CSS und JavaScript.
+                <h1>
+                    WE CREATE<br>
+                    <span>GAMES.</span>
+                </h1>
+
+                <p>
+                    Small studio. Big ideas.
+                    We create games designed to bring people together.
                 </p>
 
-                <button id="testButton">
-                    Klick mich!
-                </button>
+                <div class="hero-buttons">
+                    <a href="#game" class="button primary">
+                        Discover Blue Party
+                    </a>
 
-                <p id="message"></p>
+                    <a href="#studio" class="button secondary">
+                        About BlueStudio
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>2027</strong>
+                        <span>FIRST GAME RELEASE</span>
+                    </div>
+
+                    <div>
+                        <strong>BLUE PARTY</strong>
+                        <span>OUR UPCOMING GAME</span>
+                    </div>
+                </div>
+
             </div>
+
+            <div class="hero-art">
+                <img
+                    src="images/blue-party-characters.webp"
+                    alt="Die vier Charaktere aus Blue Party"
+                    class="character-image"
+                >
+
+                <div class="art-label">
+                    <span>MEET THE CREW</span>
+                    <span>BLUE PARTY © BLUESTUDIO</span>
+                </div>
+            </div>
+
         </section>
 
-        <section id="about" class="about">
-            <h2>Über diese Website</h2>
-            <p>
-                Diese Website wurde komplett selbst programmiert.
-                Hier kann ich meine eigenen Ideen verwirklichen.
+
+        <!-- GAME SECTION -->
+        <section class="game-section" id="game">
+
+            <div class="section-label">01 / OUR UPCOMING GAME</div>
+
+            <div class="game-content">
+
+                <div>
+                    <p class="eyebrow">THE NEXT BIG ADVENTURE</p>
+
+                    <h2>
+                        INTRODUCING<br>
+                        <span>BLUE PARTY</span>
+                    </h2>
+
+                    <p class="game-description">
+                        Meet the characters, discover the world
+                        and get ready for Blue Party.
+
+                        Our first indie game is currently in development.
+                        More information, gameplay and announcements
+                        will follow.
+                    </p>
+
+                    <a href="#steam" class="button primary">
+                        Explore the game ↗
+                    </a>
+                </div>
+
+                <div class="release-card">
+                    <span class="release-label">EXPECTED RELEASE</span>
+                    <strong>2027</strong>
+                    <span class="release-platform">PC · STEAM</span>
+                    <div class="release-line"></div>
+                    <p>Something exciting is coming.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHARACTERS -->
+        <section class="characters-section" id="characters">
+
+            <div class="section-label">02 / MEET THE CHARACTERS</div>
+
+            <h2>
+                FOUR CHARACTERS.<br>
+                <span>ONE BIG PARTY.</span>
+            </h2>
+
+            <p class="characters-description">
+                Every great adventure needs unforgettable characters.
+                Meet the crew of Blue Party.
             </p>
+
+            <div class="characters-art">
+                <img
+                    src="images/blue-party-characters.webp"
+                    alt="Die vier Blue Party Charaktere"
+                    loading="lazy"
+                >
+            </div>
+
         </section>
 
-        <section id="contact" class="about">
-            <h2>Kontakt</h2>
-            <p>Hier könnte später dein Kontaktbereich stehen.</p>
+
+        <!-- STUDIO -->
+        <section class="studio-section" id="studio">
+
+            <div class="section-label">03 / WHO WE ARE</div>
+
+            <h2>
+                BUILT WITH<br>
+                <span>PASSION.</span>
+            </h2>
+
+            <p>
+                BlueStudio is an independent game development studio
+                focused on creating unique gaming experiences.
+
+                We believe in creativity, memorable characters
+                and games that bring people together.
+            </p>
+
+            <div class="studio-tag">
+                INDEPENDENT · CREATIVE · PASSIONATE
+            </div>
+
         </section>
+
+
+        <!-- STEAM -->
+        <section class="steam-section" id="steam">
+
+            <p class="eyebrow">COMING IN 2027</p>
+
+            <h2>READY TO PLAY?</h2>
+
+            <p>
+                Blue Party is coming to Steam.
+                Stay tuned for more announcements.
+            </p>
+
+            <button class="button primary" id="steamButton">
+                Steam page coming soon
+            </button>
+
+            <p id="steamMessage" class="steam-message" aria-live="polite"></p>
+
+        </section>
+
     </main>
 
+
+    <!-- FOOTER -->
     <footer>
-        © 2026 Meine Website | Selbst programmiert
+
+        <a href="#home" class="footer-logo">
+            BLUE<span>STUDIO</span>
+        </a>
+
+        <p>Independent Game Development Studio</p>
+
+        <p class="copyright">
+            © <span id="currentYear"></span> BlueStudio.
+            All rights reserved.
+        </p>
+
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>
